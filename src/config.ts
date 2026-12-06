@@ -54,7 +54,7 @@ export const config = {
   title: '$mole · he lives at the bottom.',
   description: 'everyone is looking for the bottom. mole lives there.',
   /** Sajtens adress (för delningsbilden på X). Fylls i efter deploy. */
-  siteUrl: '',
+  siteUrl: 'https://mole-three-umber.vercel.app',
 
   /** Kontraktsadress. Lämna tom ('') före launch → visar "coming soon" */
   ca: '',
