@@ -57,10 +57,10 @@ export const config = {
   siteUrl: 'https://mole-three-umber.vercel.app',
 
   /** Kontraktsadress. Lämna tom ('') före launch → visar "coming soon" */
-  ca: '',
+  ca: 'HpUQNzNxo7vv7kYzwvNJqisnydvipV48e3Bp3LGBpump',
   /** Länkar. pump.fun- och dexscreener-länkar skapas automatiskt från CA */
   links: {
-    x: 'https://x.com/molewrld',
+    x: 'https://x.com/Molewrld',
     community: '',
   },
 
