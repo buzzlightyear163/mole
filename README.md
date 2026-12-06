@@ -1,4 +1,8 @@
-# Meme-mall (layout från inuwrld.fun)
+# mole ($mole) · he lives at the bottom.
+
+Byggd på meme-mallen (layout från inuwrld.fun).
+
+## Meme-mall (layout från inuwrld.fun)
 
 En mall för meme-launches, återuppbyggd efter **https://inuwrld.fun/**.
 Allt som är coin-specifikt (ticker, CA, länkar, bilder, intro-texter, färger) styrs från **en fil: `src/config.ts`**.
